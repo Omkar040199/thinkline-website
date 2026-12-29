@@ -13,42 +13,18 @@ export const Logo: React.FC<LogoProps> = ({
 }) => {
   return (
     <div className={`flex items-center gap-3 select-none ${className}`}>
-      {/* Inline SVG Logo Mark in Dark Blue #0a1c2f and Light Azure #b4dffc */}
-      <div
-        className={`w-10 h-10 rounded-xl flex items-center justify-center shrink-0 transition-transform hover:scale-105 ${
+      {/* 1. Actual uploaded PNG logo on the left */}
+      <img
+        src="./logo.png"
+        alt="ThinkLine Creatives"
+        className={`h-10 md:h-12 w-auto object-contain shrink-0 ${
           variant === 'light'
-            ? 'bg-[#b4dffc] text-[#0a1c2f]'
-            : 'bg-[#0a1c2f] text-[#b4dffc]'
-        } shadow-xs`}
-      >
-        <svg
-          className="w-5 h-5"
-          viewBox="0 0 32 32"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          {/* Dynamic ascending line of ThinkLine */}
-          <path
-            d="M7 21L14 9L19 16L25 9"
-            stroke="currentColor"
-            strokeWidth="2.5"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          />
-          {/* Stable foundation line */}
-          <path
-            d="M7 24H25"
-            stroke={variant === 'light' ? '#0a1c2f' : '#ffffff'}
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeOpacity="0.85"
-          />
-          {/* Apex node */}
-          <circle cx="25" cy="9" r="2" fill="currentColor" />
-        </svg>
-      </div>
+            ? 'bg-white rounded-lg p-0.5 shadow-xs'
+            : 'mix-blend-multiply'
+        }`}
+      />
 
-      {/* Brand Typography & Tagline */}
+      {/* 2. "ThinkLine Creatives" brand text & "MEDIA • MARKETING • TECHNOLOGY" tagline on the right */}
       <div className="flex flex-col justify-center">
         <div className="flex items-baseline gap-1.5 leading-none">
           <span
