@@ -39,6 +39,18 @@ export const Clients: React.FC = () => {
               className="group bg-white rounded-2xl border border-slate-200 overflow-hidden flex flex-col justify-between transition-all duration-200 hover:border-[#b4dffc] hover:shadow-md p-6"
             >
               <div>
+                {/* Logo Container on Clean White Background */}
+                {client.imageSrc && (
+                  <div className="bg-white flex items-center justify-center p-4 h-36 border-b border-slate-100 mb-6 -mx-6 -mt-6">
+                    <img
+                      src={client.imageSrc}
+                      alt={`${client.name} — ${client.category}`}
+                      className="max-h-full max-w-full object-contain"
+                      loading="lazy"
+                    />
+                  </div>
+                )}
+
                 <div className="flex items-center justify-between mb-4">
                   <span className="flex items-center gap-1.5 text-xs font-medium text-slate-600 bg-slate-50 px-2.5 py-1 rounded-md">
                     {getCategoryIcon(client.category)}

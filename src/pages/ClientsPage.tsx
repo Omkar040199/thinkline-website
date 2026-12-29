@@ -52,34 +52,17 @@ export const ClientsPage: React.FC = () => {
                 className="group bg-white rounded-3xl border border-slate-200 overflow-hidden flex flex-col justify-between transition-all duration-200 hover:border-[#b4dffc] hover:shadow-md"
               >
                 <div>
-                  {/* Visual Frame */}
+                  {/* Logo Container on Clean White Background */}
                   {client.imageSrc ? (
-                    <div className="relative aspect-16/9 sm:aspect-21/9 lg:aspect-16/9 overflow-hidden bg-slate-100">
+                    <div className="bg-white flex items-center justify-center p-4 h-36 border-b border-slate-100">
                       <img
                         src={client.imageSrc}
                         alt={`${client.name} — ${client.category}`}
-                        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                        className="max-h-full max-w-full object-contain"
                         loading="lazy"
-                        referrerPolicy="no-referrer"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-80" />
-                      <div className="absolute bottom-4 left-5 right-5 flex items-center justify-between text-white text-xs font-medium">
-                        <span className="flex items-center gap-1.5 bg-black/50 backdrop-blur-xs px-3 py-1 rounded-md">
-                          {getCategoryIcon(client.category)}
-                          <span className="text-[11px] text-[#b4dffc] font-semibold">{client.category}</span>
-                        </span>
-                        <span className="text-[11px] tracking-wider uppercase text-white/90">Case Study</span>
-                      </div>
                     </div>
-                  ) : (
-                    <div className="p-6 bg-slate-50 border-b border-slate-100 flex items-center justify-between">
-                      <span className="flex items-center gap-1.5 text-xs font-semibold text-[#0a1c2f] bg-[#b4dffc]/40 px-3 py-1 rounded-md">
-                        {getCategoryIcon(client.category)}
-                        <span>{client.category}</span>
-                      </span>
-                      <span className="text-xs font-mono text-slate-400">Collaborator</span>
-                    </div>
-                  )}
+                  ) : null}
 
                   {/* Card Content */}
                   <div className="p-6 sm:p-8">

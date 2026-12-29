@@ -1,7 +1,4 @@
 import { ClientCollaboration } from '../types.ts';
-import resortImg from '../assets/images/resort_hospitality_1798548612431.jpg';
-import diningImg from '../assets/images/dining_culinary_1798548612906.jpg';
-import retailImg from '../assets/images/retail_lifestyle_1798548613606.jpg';
 
 export const clientCollaborations: ClientCollaboration[] = [
   {
@@ -15,7 +12,7 @@ export const clientCollaborations: ClientCollaboration[] = [
       'Local SEO & Google Business Profile 3-pack dominance',
       'High-resolution visual content & social storytelling',
     ],
-    imageSrc: resortImg,
+    imageSrc: './shilpgram.png',
     featured: true,
   },
   {
@@ -29,7 +26,7 @@ export const clientCollaborations: ClientCollaboration[] = [
       'High-engagement culinary social media campaigns',
       'Digital interactive menu & seasonal event promotion',
     ],
-    imageSrc: diningImg,
+    imageSrc: './sayaji.png',
     featured: true,
   },
   {
@@ -43,6 +40,7 @@ export const clientCollaborations: ClientCollaboration[] = [
       'High-conversion landing page & inquiry funnel',
       'Targeted Meta & Google search acquisition campaigns',
     ],
+    imageSrc: './ratnesh.png',
     featured: true,
   },
   {
@@ -56,7 +54,7 @@ export const clientCollaborations: ClientCollaboration[] = [
       'Omnichannel social media marketing & lookbooks',
       'Geo-fenced promotional campaigns for seasonal launches',
     ],
-    imageSrc: retailImg,
+    imageSrc: './evom-retail.png',
     featured: true,
   },
 ];

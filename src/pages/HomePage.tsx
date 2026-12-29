@@ -263,20 +263,34 @@ export const HomePage: React.FC = () => {
             {clientCollaborations.map((client, idx) => (
               <div
                 key={idx}
-                className="bg-white rounded-2xl border border-slate-200 p-5 flex flex-col justify-between transition-all hover:border-[#b4dffc] hover:shadow-xs"
+                className="bg-white rounded-2xl border border-slate-200 overflow-hidden flex flex-col justify-between transition-all hover:border-[#b4dffc] hover:shadow-sm"
               >
                 <div>
-                  <span className="text-[11px] font-semibold text-[#0a1c2f] bg-[#b4dffc]/30 px-2 py-0.5 rounded-md inline-block mb-3">
-                    {client.category}
-                  </span>
-                  <h3 className="text-base font-bold text-[#0a1c2f] mb-2">
-                    {client.name}
-                  </h3>
-                  <p className="text-xs text-slate-600 line-clamp-3 mb-3">
-                    {client.description}
-                  </p>
+                  {/* Logo Container on Clean White Background */}
+                  {client.imageSrc ? (
+                    <div className="bg-white flex items-center justify-center p-4 h-36 border-b border-slate-100">
+                      <img
+                        src={client.imageSrc}
+                        alt={`${client.name} — ${client.category}`}
+                        className="max-h-full max-w-full object-contain"
+                        loading="lazy"
+                      />
+                    </div>
+                  ) : null}
+
+                  <div className="p-5">
+                    <span className="text-[11px] font-semibold text-[#0a1c2f] bg-[#b4dffc]/30 px-2 py-0.5 rounded-md inline-block mb-3">
+                      {client.category}
+                    </span>
+                    <h3 className="text-base font-bold text-[#0a1c2f] mb-2">
+                      {client.name}
+                    </h3>
+                    <p className="text-xs text-slate-600 line-clamp-3 mb-3">
+                      {client.description}
+                    </p>
+                  </div>
                 </div>
-                <div className="pt-3 border-t border-slate-100">
+                <div className="px-5 pb-5 pt-3 border-t border-slate-100">
                   <p className="text-[11px] font-semibold text-[#0a1c2f]">
                     {client.outcome}
                   </p>
