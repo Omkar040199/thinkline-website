@@ -111,21 +111,21 @@ export const ProcessPage: React.FC = () => {
       </section>
 
       {/* 2. Detailed Steps List */}
-      <section className="py-20 lg:py-28 bg-white">
+      <section className="py-12 sm:py-16 lg:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="space-y-12">
+          <div className="space-y-8 sm:space-y-12">
             {steps.map((step) => {
               const Icon = step.icon;
               return (
                 <div
                   key={step.number}
-                  className="bg-white rounded-3xl border border-slate-200 p-8 sm:p-12 transition-all hover:border-[#b4dffc] hover:shadow-xs"
+                  className="bg-white rounded-2xl sm:rounded-3xl border border-slate-200 p-6 sm:p-10 lg:p-12 transition-all hover:border-[#b4dffc] hover:shadow-xs"
                 >
-                  <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                  <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-start">
                     {/* Left: Step Identification */}
                     <div className="lg:col-span-4">
-                      <div className="flex items-center gap-4 mb-4">
-                        <span className="text-4xl font-bold font-mono text-[#0a1c2f]">
+                      <div className="flex items-center gap-3 sm:gap-4 mb-3 sm:mb-4">
+                        <span className="text-3xl sm:text-4xl font-bold font-mono text-[#0a1c2f]">
                           {step.number}
                         </span>
                         <div className="w-10 h-10 rounded-xl bg-[#b4dffc]/40 flex items-center justify-center text-[#0a1c2f]">
@@ -133,27 +133,27 @@ export const ProcessPage: React.FC = () => {
                         </div>
                       </div>
 
-                      <h2 className="text-2xl font-bold text-[#0a1c2f] mb-1">
+                      <h2 className="text-xl sm:text-2xl font-bold text-[#0a1c2f] mb-1">
                         {step.title}
                       </h2>
-                      <p className="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-3">
+                      <p className="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2 sm:mb-3">
                         {step.tagline}
                       </p>
-                      <span className="inline-block text-xs font-mono font-medium text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md mb-4">
+                      <span className="inline-block text-[11px] sm:text-xs font-mono font-medium text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md mb-3 sm:mb-4">
                         {step.timing}
                       </span>
-                      <p className="text-sm text-[#334155] leading-relaxed">
+                      <p className="text-xs sm:text-sm text-[#334155] leading-relaxed">
                         {step.description}
                       </p>
                     </div>
 
-                    {/* Right: Inputs & Deliverables Grid */}
-                    <div className="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-6 bg-slate-50/70 p-6 sm:p-8 rounded-2xl border border-slate-100">
+                    {/* Right: Inputs & Deliverables Grid (1 on mobile, 2 on tablet/desktop) */}
+                    <div className="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6 bg-slate-50/70 p-5 sm:p-8 rounded-2xl border border-slate-100">
                       <div>
-                        <h3 className="text-xs font-bold uppercase tracking-wider text-[#0a1c2f] mb-3">
+                        <h3 className="text-xs font-bold uppercase tracking-wider text-[#0a1c2f] mb-2.5 sm:mb-3">
                           Phase Inputs & Analysis
                         </h3>
-                        <ul className="space-y-2 text-xs text-slate-600">
+                        <ul className="space-y-1.5 sm:space-y-2 text-xs text-slate-600">
                           {step.inputs.map((inp, idx) => (
                             <li key={idx} className="flex items-start gap-2">
                               <span className="w-1.5 h-1.5 rounded-full bg-slate-400 mt-1.5 shrink-0" />
@@ -164,10 +164,10 @@ export const ProcessPage: React.FC = () => {
                       </div>
 
                       <div>
-                        <h3 className="text-xs font-bold uppercase tracking-wider text-[#0a1c2f] mb-3">
+                        <h3 className="text-xs font-bold uppercase tracking-wider text-[#0a1c2f] mb-2.5 sm:mb-3">
                           Concrete Deliverables
                         </h3>
-                        <ul className="space-y-2 text-xs text-slate-700 font-medium">
+                        <ul className="space-y-1.5 sm:space-y-2 text-xs text-slate-700 font-medium">
                           {step.deliverables.map((del, idx) => (
                             <li key={idx} className="flex items-start gap-2">
                               <CheckCircle2 className="w-3.5 h-3.5 text-[#0a1c2f] mt-0.5 shrink-0" />

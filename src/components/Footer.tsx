@@ -16,9 +16,9 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenTerms }) =>
   return (
     <footer className="bg-[#0a1c2f] text-white pt-16 pb-12 border-t border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 sm:gap-10 pb-12 border-b border-white/10">
           {/* Col 1: Brand & Bio (4 cols) */}
-          <div className="lg:col-span-4">
+          <div className="sm:col-span-2 lg:col-span-4">
             <Link to="/" className="inline-block mb-4" aria-label="ThinkLine Creatives Home">
               <Logo variant="light" />
             </Link>
@@ -34,7 +34,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenTerms }) =>
                 href="https://wa.me/919421890104"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-9 h-9 rounded-lg bg-white/10 hover:bg-[#b4dffc] hover:text-[#0a1c2f] flex items-center justify-center transition-colors text-white"
+                className="w-11 h-11 min-w-[44px] min-h-[44px] rounded-lg bg-white/10 hover:bg-[#b4dffc] hover:text-[#0a1c2f] flex items-center justify-center transition-colors text-white"
                 aria-label="WhatsApp ThinkLine Creatives"
               >
                 <MessageCircle className="w-4 h-4" />
@@ -42,7 +42,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenTerms }) =>
 
               <a
                 href="tel:+919421890104"
-                className="w-9 h-9 rounded-lg bg-white/10 hover:bg-[#b4dffc] hover:text-[#0a1c2f] flex items-center justify-center transition-colors text-white"
+                className="w-11 h-11 min-w-[44px] min-h-[44px] rounded-lg bg-white/10 hover:bg-[#b4dffc] hover:text-[#0a1c2f] flex items-center justify-center transition-colors text-white"
                 aria-label="Call +91 94218 90104"
               >
                 <Phone className="w-4 h-4" />
@@ -50,7 +50,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenTerms }) =>
 
               <a
                 href="mailto:info@thinkline.online"
-                className="w-9 h-9 rounded-lg bg-white/10 hover:bg-[#b4dffc] hover:text-[#0a1c2f] flex items-center justify-center transition-colors text-white"
+                className="w-11 h-11 min-w-[44px] min-h-[44px] rounded-lg bg-white/10 hover:bg-[#b4dffc] hover:text-[#0a1c2f] flex items-center justify-center transition-colors text-white"
                 aria-label="Email info@thinkline.online"
               >
                 <Mail className="w-4 h-4" />
@@ -58,7 +58,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenTerms }) =>
 
               <a
                 href="https://www.thinkline.online"
-                className="w-9 h-9 rounded-lg bg-white/10 hover:bg-[#b4dffc] hover:text-[#0a1c2f] flex items-center justify-center transition-colors text-white"
+                className="w-11 h-11 min-w-[44px] min-h-[44px] rounded-lg bg-white/10 hover:bg-[#b4dffc] hover:text-[#0a1c2f] flex items-center justify-center transition-colors text-white"
                 aria-label="Visit thinkline.online"
               >
                 <Globe className="w-4 h-4" />
@@ -71,34 +71,34 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenTerms }) =>
             <h4 className="text-xs font-bold uppercase tracking-wider text-[#b4dffc] mb-4">
               Core Capabilities
             </h4>
-            <ul className="space-y-2.5 text-xs text-slate-300">
+            <ul className="space-y-2 text-xs text-slate-300">
               <li>
-                <Link to="/services" className="hover:text-white hover:underline transition-colors">
+                <Link to="/services" className="hover:text-white hover:underline transition-colors py-1 inline-block">
                   Search Engine Optimization (SEO)
                 </Link>
               </li>
               <li>
-                <Link to="/services" className="hover:text-white hover:underline transition-colors">
+                <Link to="/services" className="hover:text-white hover:underline transition-colors py-1 inline-block">
                   Local SEO & Google Business Profile
                 </Link>
               </li>
               <li>
-                <Link to="/services" className="hover:text-white hover:underline transition-colors">
+                <Link to="/services" className="hover:text-white hover:underline transition-colors py-1 inline-block">
                   Website Design & Development
                 </Link>
               </li>
               <li>
-                <Link to="/services" className="hover:text-white hover:underline transition-colors">
+                <Link to="/services" className="hover:text-white hover:underline transition-colors py-1 inline-block">
                   Brand Strategy & Creative Design
                 </Link>
               </li>
               <li>
-                <Link to="/services" className="hover:text-white hover:underline transition-colors">
+                <Link to="/services" className="hover:text-white hover:underline transition-colors py-1 inline-block">
                   Social Media Marketing
                 </Link>
               </li>
               <li>
-                <Link to="/services" className="hover:text-white hover:underline transition-colors">
+                <Link to="/services" className="hover:text-white hover:underline transition-colors py-1 inline-block">
                   Performance Marketing & Ads
                 </Link>
               </li>
@@ -110,34 +110,34 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenTerms }) =>
             <h4 className="text-xs font-bold uppercase tracking-wider text-[#b4dffc] mb-4">
               Pages
             </h4>
-            <ul className="space-y-2.5 text-xs text-slate-300">
+            <ul className="space-y-2 text-xs text-slate-300">
               <li>
-                <Link to="/" className="hover:text-white hover:underline transition-colors">
+                <Link to="/" className="hover:text-white hover:underline transition-colors py-1 inline-block">
                   Home
                 </Link>
               </li>
               <li>
-                <Link to="/about" className="hover:text-white hover:underline transition-colors">
+                <Link to="/about" className="hover:text-white hover:underline transition-colors py-1 inline-block">
                   About Us
                 </Link>
               </li>
               <li>
-                <Link to="/services" className="hover:text-white hover:underline transition-colors">
+                <Link to="/services" className="hover:text-white hover:underline transition-colors py-1 inline-block">
                   Services
                 </Link>
               </li>
               <li>
-                <Link to="/process" className="hover:text-white hover:underline transition-colors">
+                <Link to="/process" className="hover:text-white hover:underline transition-colors py-1 inline-block">
                   Execution Process
                 </Link>
               </li>
               <li>
-                <Link to="/clients" className="hover:text-white hover:underline transition-colors">
+                <Link to="/clients" className="hover:text-white hover:underline transition-colors py-1 inline-block">
                   Client Results
                 </Link>
               </li>
               <li>
-                <Link to="/contact" className="hover:text-white hover:underline transition-colors">
+                <Link to="/contact" className="hover:text-white hover:underline transition-colors py-1 inline-block">
                   Contact & Brief
                 </Link>
               </li>
@@ -145,7 +145,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenTerms }) =>
           </div>
 
           {/* Col 4: Studio Headquarters (3 cols) */}
-          <div className="lg:col-span-3">
+          <div className="sm:col-span-2 lg:col-span-3">
             <h4 className="text-xs font-bold uppercase tracking-wider text-[#b4dffc] mb-4">
               Studio Headquarters
             </h4>
@@ -160,14 +160,14 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenTerms }) =>
 
               <div className="flex items-center gap-2.5">
                 <Phone className="w-4 h-4 text-[#b4dffc] shrink-0" />
-                <a href="tel:+919421890104" className="hover:text-white font-mono">
+                <a href="tel:+919421890104" className="hover:text-white font-mono min-h-[36px] inline-flex items-center">
                   +91 94218 90104
                 </a>
               </div>
 
               <div className="flex items-center gap-2.5">
                 <Mail className="w-4 h-4 text-[#b4dffc] shrink-0" />
-                <a href="mailto:info@thinkline.online" className="hover:text-white font-mono">
+                <a href="mailto:info@thinkline.online" className="hover:text-white font-mono min-h-[36px] inline-flex items-center">
                   info@thinkline.online
                 </a>
               </div>
@@ -178,7 +178,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenTerms }) =>
                   href="https://www.thinkline.online"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-white inline-flex items-center gap-1 font-mono"
+                  className="hover:text-white inline-flex items-center gap-1 font-mono min-h-[36px]"
                 >
                   <span>https://www.thinkline.online</span>
                   <ExternalLink className="w-3 h-3 text-[#b4dffc]" />
@@ -194,27 +194,27 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenTerms }) =>
             © 2026 ThinkLine Creatives. Media • Marketing • Technology. All rights reserved.
           </p>
 
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
             <button
               type="button"
               onClick={onOpenPrivacy}
-              className="hover:text-white transition-colors underline-offset-4 hover:underline"
+              className="hover:text-white transition-colors underline-offset-4 hover:underline min-h-[44px] inline-flex items-center py-2"
             >
               Privacy Policy
             </button>
-            <span className="text-slate-600">·</span>
+            <span className="text-slate-600 hidden sm:inline">·</span>
             <button
               type="button"
               onClick={onOpenTerms}
-              className="hover:text-white transition-colors underline-offset-4 hover:underline"
+              className="hover:text-white transition-colors underline-offset-4 hover:underline min-h-[44px] inline-flex items-center py-2"
             >
               Terms & Conditions
             </button>
-            <span className="text-slate-600">·</span>
+            <span className="text-slate-600 hidden sm:inline">·</span>
             <button
               type="button"
               onClick={scrollToTop}
-              className="inline-flex items-center gap-1 p-1 hover:text-white transition-colors"
+              className="inline-flex items-center gap-1 hover:text-white transition-colors min-h-[44px] py-2"
               aria-label="Scroll to top"
             >
               <span>Back to Top</span>

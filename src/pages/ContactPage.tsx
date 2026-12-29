@@ -144,14 +144,14 @@ export const ContactPage: React.FC = () => {
                     href="https://wa.me/919421890104"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-2 px-4 py-3 text-xs font-semibold text-[#0a1c2f] bg-[#b4dffc] hover:bg-[#cbeaff] rounded-xl transition-colors"
+                    className="inline-flex items-center justify-center gap-2 px-4 py-3 min-h-[44px] text-xs font-semibold text-[#0a1c2f] bg-[#b4dffc] hover:bg-[#cbeaff] rounded-xl transition-colors"
                   >
                     <MessageCircle className="w-4 h-4" />
                     <span>Message on WhatsApp</span>
                   </a>
                   <a
                     href="tel:+919421890104"
-                    className="inline-flex items-center justify-center gap-2 px-4 py-3 text-xs font-semibold text-white bg-white/10 hover:bg-white/20 rounded-xl transition-colors border border-white/20"
+                    className="inline-flex items-center justify-center gap-2 px-4 py-3 min-h-[44px] text-xs font-semibold text-white bg-white/10 hover:bg-white/20 rounded-xl transition-colors border border-white/20"
                   >
                     <Phone className="w-3.5 h-3.5 text-[#b4dffc]" />
                     <span className="tabular-nums">+91 94218 90104</span>
@@ -178,7 +178,7 @@ export const ContactPage: React.FC = () => {
                         <button
                           type="button"
                           onClick={() => copyToClipboard(fullAddress, 'address')}
-                          className="inline-flex items-center gap-1 font-medium text-[#0a1c2f] hover:underline"
+                          className="inline-flex items-center gap-1 font-medium text-[#0a1c2f] hover:underline min-h-[36px] py-1"
                         >
                           {copiedAddress ? (
                             <>
@@ -197,7 +197,7 @@ export const ContactPage: React.FC = () => {
                           href="https://maps.google.com/?q=Sawantwadi+Maharashtra+416510"
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1 font-medium text-[#0a1c2f] hover:underline"
+                          className="inline-flex items-center gap-1 font-medium text-[#0a1c2f] hover:underline min-h-[36px] py-1"
                         >
                           <span>Open in Maps</span>
                           <ArrowRight className="w-3 h-3" />
@@ -217,7 +217,7 @@ export const ContactPage: React.FC = () => {
                       <div className="flex items-center gap-3 mt-2 text-xs">
                         <a
                           href="tel:+919421890104"
-                          className="inline-flex items-center gap-1 font-medium text-[#0a1c2f] hover:underline"
+                          className="inline-flex items-center gap-1 font-medium text-[#0a1c2f] hover:underline min-h-[36px] py-1"
                         >
                           <span>Call Now</span>
                         </a>
@@ -225,7 +225,7 @@ export const ContactPage: React.FC = () => {
                         <button
                           type="button"
                           onClick={() => copyToClipboard('+919421890104', 'phone')}
-                          className="inline-flex items-center gap-1 font-medium text-[#0a1c2f] hover:underline"
+                          className="inline-flex items-center gap-1 font-medium text-[#0a1c2f] hover:underline min-h-[36px] py-1"
                         >
                           {copiedPhone ? (
                             <span className="text-emerald-700">Copied</span>
@@ -318,7 +318,7 @@ export const ContactPage: React.FC = () => {
                         onChange={(e) =>
                           setFormData({ ...formData, fullName: e.target.value })
                         }
-                        className="w-full px-3.5 py-2.5 text-xs text-[#0a1c2f] bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#0a1c2f] focus:border-transparent transition-all placeholder:text-slate-400"
+                        className="w-full px-3.5 py-3 min-h-[44px] text-xs sm:text-sm text-[#0a1c2f] bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#0a1c2f] focus:border-transparent transition-all placeholder:text-slate-400"
                       />
                     </div>
 
@@ -338,7 +338,7 @@ export const ContactPage: React.FC = () => {
                         onChange={(e) =>
                           setFormData({ ...formData, businessName: e.target.value })
                         }
-                        className="w-full px-3.5 py-2.5 text-xs text-[#0a1c2f] bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#0a1c2f] focus:border-transparent transition-all placeholder:text-slate-400"
+                        className="w-full px-3.5 py-3 min-h-[44px] text-xs sm:text-sm text-[#0a1c2f] bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#0a1c2f] focus:border-transparent transition-all placeholder:text-slate-400"
                       />
                     </div>
                   </div>
@@ -361,7 +361,7 @@ export const ContactPage: React.FC = () => {
                         onChange={(e) =>
                           setFormData({ ...formData, phone: e.target.value })
                         }
-                        className="w-full px-3.5 py-2.5 text-xs text-[#0a1c2f] bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#0a1c2f] focus:border-transparent transition-all placeholder:text-slate-400"
+                        className="w-full px-3.5 py-3 min-h-[44px] text-xs sm:text-sm text-[#0a1c2f] bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#0a1c2f] focus:border-transparent transition-all placeholder:text-slate-400"
                       />
                     </div>
 
@@ -381,7 +381,7 @@ export const ContactPage: React.FC = () => {
                         onChange={(e) =>
                           setFormData({ ...formData, email: e.target.value })
                         }
-                        className="w-full px-3.5 py-2.5 text-xs text-[#0a1c2f] bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#0a1c2f] focus:border-transparent transition-all placeholder:text-slate-400"
+                        className="w-full px-3.5 py-3 min-h-[44px] text-xs sm:text-sm text-[#0a1c2f] bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#0a1c2f] focus:border-transparent transition-all placeholder:text-slate-400"
                       />
                     </div>
                   </div>
@@ -400,7 +400,7 @@ export const ContactPage: React.FC = () => {
                       onChange={(e) =>
                         setFormData({ ...formData, service: e.target.value })
                       }
-                      className="w-full px-3.5 py-2.5 text-xs text-[#0a1c2f] bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#0a1c2f] focus:border-transparent transition-all"
+                      className="w-full px-3.5 py-3 min-h-[44px] text-xs sm:text-sm text-[#0a1c2f] bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#0a1c2f] focus:border-transparent transition-all"
                     >
                       {servicesData.map((s) => (
                         <option key={s.id} value={s.title}>
@@ -435,7 +435,7 @@ export const ContactPage: React.FC = () => {
                       onChange={(e) =>
                         setFormData({ ...formData, message: e.target.value })
                       }
-                      className="w-full px-3.5 py-2.5 text-xs text-[#0a1c2f] bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#0a1c2f] focus:border-transparent transition-all placeholder:text-slate-400"
+                      className="w-full px-3.5 py-3 text-xs sm:text-sm text-[#0a1c2f] bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#0a1c2f] focus:border-transparent transition-all placeholder:text-slate-400"
                     />
                   </div>
 
@@ -443,7 +443,7 @@ export const ContactPage: React.FC = () => {
                   <div className="pt-2">
                     <button
                       type="submit"
-                      className="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 text-xs sm:text-sm font-semibold text-white bg-[#0a1c2f] hover:bg-[#0f2843] active:scale-[0.99] rounded-lg shadow-sm transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0a1c2f]"
+                      className="w-full inline-flex items-center justify-center gap-2 px-6 py-4 min-h-[48px] text-xs sm:text-sm font-semibold text-white bg-[#0a1c2f] hover:bg-[#0f2843] active:scale-[0.99] rounded-lg shadow-sm transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0a1c2f]"
                     >
                       <Send className="w-4 h-4 text-[#b4dffc]" />
                       <span>Submit to WhatsApp (+91 94218 90104)</span>

@@ -28,7 +28,7 @@ export default function App() {
   return (
     <HashRouter>
       <ScrollToTop />
-      <div className="min-h-screen bg-white text-[#334155] flex flex-col font-sans selection:bg-[#b4dffc] selection:text-[#0a1c2f]">
+      <div className="min-h-screen bg-white text-[#334155] flex flex-col font-sans selection:bg-[#b4dffc] selection:text-[#0a1c2f] overflow-x-hidden w-full max-w-full">
         {/* Skip to Main Content Link for Accessibility */}
         <a
           href="#main-content"
@@ -63,16 +63,16 @@ export default function App() {
           onClose={closeModal}
         />
 
-        {/* Subtle Floating WhatsApp Fast-Connect for Mobile/Desktop */}
-        <div className="fixed bottom-5 right-5 z-30 flex items-center gap-2">
+        {/* Floating WhatsApp Fast-Connect for Mobile/Desktop */}
+        <div className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-30 flex items-center gap-2">
           <a
             href="https://wa.me/919421890104"
             target="_blank"
             rel="noopener noreferrer"
-            className="group flex items-center gap-2 px-3.5 py-2.5 bg-[#0a1c2f] hover:bg-[#0f2843] text-white rounded-full shadow-lg border border-slate-700/50 transition-all hover:scale-105 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#b4dffc]"
+            className="group flex items-center gap-2.5 min-h-[44px] px-3.5 py-2.5 bg-[#0a1c2f] hover:bg-[#0f2843] text-white rounded-full shadow-xl border border-slate-700/60 transition-all hover:scale-105 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#b4dffc]"
             aria-label="Direct WhatsApp Support with ThinkLine Creatives (+91 94218 90104)"
           >
-            <div className="w-6 h-6 rounded-full bg-[#b4dffc] flex items-center justify-center text-[#0a1c2f]">
+            <div className="w-6 h-6 rounded-full bg-[#b4dffc] flex items-center justify-center text-[#0a1c2f] shrink-0">
               <MessageCircle className="w-3.5 h-3.5" />
             </div>
             <span className="hidden sm:inline text-xs font-semibold pr-1">

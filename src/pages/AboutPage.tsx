@@ -124,7 +124,7 @@ export const AboutPage: React.FC = () => {
                 <img
                   src={heroAgencyImg}
                   alt="ThinkLine Creatives team strategizing"
-                  className="rounded-xl w-full h-80 object-cover"
+                  className="rounded-xl w-full h-64 sm:h-80 object-cover"
                 />
               </div>
             </div>
@@ -133,9 +133,9 @@ export const AboutPage: React.FC = () => {
       </section>
 
       {/* 3. Why Ambitious Businesses Partner With Us (The 6 Core Pillars) */}
-      <section className="py-20 lg:py-28 bg-white border-t border-slate-100">
+      <section className="py-16 sm:py-20 lg:py-28 bg-white border-t border-slate-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl mb-16">
+          <div className="max-w-3xl mb-12 sm:mb-16">
             <div className="flex items-center gap-2 text-xs font-semibold tracking-wider text-[#0a1c2f] uppercase mb-3">
               <span className="w-6 h-[2px] bg-[#0a1c2f]" aria-hidden="true" />
               <span>Core Values</span>
@@ -143,37 +143,37 @@ export const AboutPage: React.FC = () => {
               <span className="text-slate-500 font-normal">Our Standards</span>
             </div>
 
-            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-[#0a1c2f] mb-4">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-[#0a1c2f] mb-4">
               Why Ambitious Businesses Partner With Us
             </h2>
 
-            <p className="text-base sm:text-lg text-[#334155] leading-relaxed">
+            <p className="text-sm sm:text-base lg:text-lg text-[#334155] leading-relaxed">
               We operate with the financial discipline of owners and the creative passion of artists.
               These six non-negotiable principles govern every client collaboration.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {pillars.map((pillar, idx) => {
               const Icon = pillar.icon;
               return (
                 <div
                   key={idx}
-                  className="bg-white rounded-2xl border border-slate-200 p-8 flex flex-col justify-between transition-all duration-200 hover:border-[#b4dffc] hover:shadow-sm"
+                  className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 flex flex-col justify-between transition-all duration-200 hover:border-[#b4dffc] hover:shadow-sm"
                 >
                   <div>
                     <div className="w-12 h-12 rounded-xl bg-[#b4dffc]/30 flex items-center justify-center text-[#0a1c2f] mb-6">
                       <Icon className="w-6 h-6 text-[#0a1c2f]" />
                     </div>
 
-                    <h3 className="text-xl font-bold text-[#0a1c2f] mb-1">
+                    <h3 className="text-lg sm:text-xl font-bold text-[#0a1c2f] mb-1">
                       {pillar.title}
                     </h3>
                     <p className="text-xs font-medium text-slate-500 uppercase tracking-wider mb-4">
                       {pillar.subtitle}
                     </p>
 
-                    <p className="text-sm text-[#334155] leading-relaxed">
+                    <p className="text-xs sm:text-sm text-[#334155] leading-relaxed">
                       {pillar.description}
                     </p>
                   </div>
@@ -190,26 +190,26 @@ export const AboutPage: React.FC = () => {
       </section>
 
       {/* 4. Action Banner */}
-      <section className="bg-slate-50 py-16 border-t border-slate-100">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+      <section className="bg-slate-50 py-12 sm:py-16 border-t border-slate-100">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
           <div>
-            <h3 className="text-xl font-bold text-[#0a1c2f]">
+            <h3 className="text-lg sm:text-xl font-bold text-[#0a1c2f]">
               Ready to learn how we can support your business?
             </h3>
             <p className="text-xs sm:text-sm text-slate-600 mt-1">
               Explore our execution model or book an introductory strategic call with our team.
             </p>
           </div>
-          <div className="flex items-center gap-3">
+          <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto">
             <Link
               to="/process"
-              className="px-4 py-2.5 text-xs font-semibold text-[#0a1c2f] bg-white border border-slate-200 rounded-lg hover:border-[#0a1c2f] transition-all"
+              className="px-5 py-3 text-xs font-semibold text-[#0a1c2f] bg-white border border-slate-200 rounded-lg hover:border-[#0a1c2f] transition-all min-h-[44px] inline-flex items-center justify-center text-center"
             >
               Our Process
             </Link>
             <Link
               to="/contact"
-              className="px-4 py-2.5 text-xs font-semibold text-white bg-[#0a1c2f] hover:bg-[#0f2843] rounded-lg transition-all"
+              className="px-5 py-3 text-xs font-semibold text-white bg-[#0a1c2f] hover:bg-[#0f2843] rounded-lg transition-all min-h-[44px] inline-flex items-center justify-center text-center"
             >
               Contact Us
             </Link>
