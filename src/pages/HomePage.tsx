@@ -3,7 +3,6 @@ import { Link, useNavigate } from 'react-router-dom';
 import { ArrowRight, Sparkles, TrendingUp, ShieldCheck, Zap } from 'lucide-react';
 import { servicesData } from '../data/services.ts';
 import { clientCollaborations } from '../data/clients.ts';
-import heroAgencyImg from '../assets/images/hero_creative_agency_1798548611104.jpg';
 
 export const HomePage: React.FC = () => {
   const navigate = useNavigate();
@@ -77,9 +76,9 @@ export const HomePage: React.FC = () => {
               <div className="relative rounded-2xl overflow-hidden border border-slate-200/90 shadow-sm bg-white p-2">
                 <div className="relative aspect-4/3 sm:aspect-16/10 lg:aspect-4/3 rounded-xl overflow-hidden bg-slate-50">
                   <img
-                    src={heroAgencyImg}
-                    alt="ThinkLine Creatives team collaborating on strategic digital campaigns"
-                    className="w-full h-full object-cover"
+                    src="./founders.png"
+                    alt="ThinkLine Creatives co-founders collaborating on strategic digital campaigns"
+                    className="w-full h-full object-cover object-center"
                     loading="eager"
                     referrerPolicy="no-referrer"
                   />
