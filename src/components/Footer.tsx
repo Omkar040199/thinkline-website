@@ -1,7 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Phone, Mail, MapPin, Globe, ArrowUp, MessageCircle, ExternalLink } from 'lucide-react';
-import { Logo } from './Logo.tsx';
 
 interface FooterProps {
   onOpenPrivacy: () => void;
@@ -19,8 +18,12 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenTerms }) =>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
           {/* Col 1: Brand & Bio (4 cols) */}
           <div className="lg:col-span-4">
-            <Link to="/" className="inline-block mb-4">
-              <Logo variant="light" />
+            <Link to="/" className="inline-block mb-4" aria-label="ThinkLine Creatives Home">
+              <img
+                src="./logo.png"
+                alt="ThinkLine Creatives"
+                className="h-10 w-auto object-contain brightness-0 invert"
+              />
             </Link>
 
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-sm mb-6">

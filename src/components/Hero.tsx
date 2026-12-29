@@ -1,5 +1,6 @@
 import React from 'react';
 import { ArrowRight, Sparkles, TrendingUp, ShieldCheck, Zap } from 'lucide-react';
+import heroAgencyImg from '../assets/images/hero_creative_agency_1798548611104.jpg';
 
 export const Hero: React.FC = () => {
   return (
@@ -70,7 +71,7 @@ export const Hero: React.FC = () => {
             <div className="relative rounded-2xl overflow-hidden border border-slate-200/90 shadow-sm bg-white p-2">
               <div className="relative aspect-4/3 sm:aspect-16/10 lg:aspect-4/3 rounded-xl overflow-hidden bg-slate-50">
                 <img
-                  src="/src/assets/images/hero_creative_agency_1798548611104.jpg"
+                  src={heroAgencyImg}
                   alt="ThinkLine Creatives team collaborating on strategic digital campaigns"
                   className="w-full h-full object-cover"
                   loading="eager"

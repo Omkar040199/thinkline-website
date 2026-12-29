@@ -1,4 +1,7 @@
 import { ClientCollaboration } from '../types.ts';
+import resortImg from '../assets/images/resort_hospitality_1798548612431.jpg';
+import diningImg from '../assets/images/dining_culinary_1798548612906.jpg';
+import retailImg from '../assets/images/retail_lifestyle_1798548613606.jpg';
 
 export const clientCollaborations: ClientCollaboration[] = [
   {
@@ -12,7 +15,7 @@ export const clientCollaborations: ClientCollaboration[] = [
       'Local SEO & Google Business Profile 3-pack dominance',
       'High-resolution visual content & social storytelling',
     ],
-    imageSrc: '/src/assets/images/resort_hospitality_1798548612431.jpg',
+    imageSrc: resortImg,
     featured: true,
   },
   {
@@ -26,7 +29,7 @@ export const clientCollaborations: ClientCollaboration[] = [
       'High-engagement culinary social media campaigns',
       'Digital interactive menu & seasonal event promotion',
     ],
-    imageSrc: '/src/assets/images/dining_culinary_1798548612906.jpg',
+    imageSrc: diningImg,
     featured: true,
   },
   {
@@ -53,7 +56,7 @@ export const clientCollaborations: ClientCollaboration[] = [
       'Omnichannel social media marketing & lookbooks',
       'Geo-fenced promotional campaigns for seasonal launches',
     ],
-    imageSrc: '/src/assets/images/retail_lifestyle_1798548613606.jpg',
+    imageSrc: retailImg,
     featured: true,
   },
 ];

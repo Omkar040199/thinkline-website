@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Target, MessageSquare, Sparkles, Terminal, Award, LineChart, ArrowRight, ShieldCheck, CheckCircle2 } from 'lucide-react';
+import heroAgencyImg from '../assets/images/hero_creative_agency_1798548611104.jpg';
 
 export const AboutPage: React.FC = () => {
   const pillars = [
@@ -121,7 +122,7 @@ export const AboutPage: React.FC = () => {
             <div className="lg:col-span-6">
               <div className="rounded-2xl border border-slate-200 overflow-hidden shadow-sm p-2 bg-slate-50">
                 <img
-                  src="/src/assets/images/hero_creative_agency_1798548611104.jpg"
+                  src={heroAgencyImg}
                   alt="ThinkLine Creatives team strategizing"
                   className="rounded-xl w-full h-80 object-cover"
                 />

@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { NavLink, Link, useNavigate } from 'react-router-dom';
 import { Phone, Menu, X, ArrowUpRight } from 'lucide-react';
-import { Logo } from './Logo.tsx';
 
 interface NavbarProps {
   onOpenPrivacy?: () => void;
@@ -45,7 +44,11 @@ export const Navbar: React.FC<NavbarProps> = () => {
               className="focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0a1c2f] rounded-lg"
               aria-label="ThinkLine Creatives Home"
             >
-              <Logo variant="dark" />
+              <img
+                src="./logo.png"
+                alt="ThinkLine Creatives"
+                className="h-10 w-auto object-contain"
+              />
             </Link>
 
             {/* Zone 2: Navigation Links */}
@@ -138,7 +141,13 @@ export const Navbar: React.FC<NavbarProps> = () => {
             aria-label="Mobile Navigation"
           >
             <div className="flex items-center justify-between pb-6 border-b border-slate-100">
-              <Logo variant="dark" showTagline={false} />
+              <Link to="/" onClick={() => setMobileMenuOpen(false)}>
+                <img
+                  src="./logo.png"
+                  alt="ThinkLine Creatives"
+                  className="h-9 w-auto object-contain"
+                />
+              </Link>
               <button
                 type="button"
                 onClick={() => setMobileMenuOpen(false)}
