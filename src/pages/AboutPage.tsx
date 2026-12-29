@@ -122,7 +122,7 @@ export const AboutPage: React.FC = () => {
               <div className="rounded-2xl border border-slate-200 overflow-hidden shadow-sm p-2 bg-slate-50">
                 <div className="rounded-xl overflow-hidden h-64 sm:h-80 w-full bg-slate-100">
                   <img
-                    src="./founders.png"
+                    src="./founders.jpg"
                     alt="ThinkLine Creatives co-founders strategizing"
                     className="w-full h-full object-cover object-center"
                     loading="eager"

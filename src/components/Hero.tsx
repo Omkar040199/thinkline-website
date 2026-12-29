@@ -70,7 +70,7 @@ export const Hero: React.FC = () => {
             <div className="relative rounded-2xl overflow-hidden border border-slate-200/90 shadow-sm bg-white p-2">
               <div className="relative aspect-4/3 sm:aspect-16/10 lg:aspect-4/3 rounded-xl overflow-hidden bg-slate-50">
                 <img
-                  src="./founders.png"
+                  src="./founders.jpg"
                   alt="ThinkLine Creatives co-founders collaborating on strategic digital campaigns"
                   className="w-full h-full object-cover object-center"
                   loading="eager"
