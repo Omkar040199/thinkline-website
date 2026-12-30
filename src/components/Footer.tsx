@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Phone, Mail, MapPin, Globe, ArrowUp, MessageCircle, ExternalLink } from 'lucide-react';
+import { Phone, Mail, MapPin, Globe, ArrowUp, MessageCircle, ExternalLink, Facebook, Instagram, Linkedin } from 'lucide-react';
 import { Logo } from './Logo.tsx';
 
 interface FooterProps {
@@ -29,7 +29,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenTerms }) =>
               ambitious enterprises.
             </p>
 
-            <div className="flex items-center gap-3">
+            <div className="flex flex-wrap items-center gap-3">
               <a
                 href="https://wa.me/919421890104"
                 target="_blank"
@@ -57,11 +57,33 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenTerms }) =>
               </a>
 
               <a
-                href="https://www.thinkline.online"
+                href="https://www.facebook.com/share/1G8tMtijfn/"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-11 h-11 min-w-[44px] min-h-[44px] rounded-lg bg-white/10 hover:bg-[#b4dffc] hover:text-[#0a1c2f] flex items-center justify-center transition-colors text-white"
-                aria-label="Visit thinkline.online"
+                aria-label="Facebook"
               >
-                <Globe className="w-4 h-4" />
+                <Facebook className="w-4 h-4" />
+              </a>
+
+              <a
+                href="https://www.instagram.com/thinklinecreatives?lqvp=MTQzc2tvdGVsMHZnMg=="
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-11 h-11 min-w-[44px] min-h-[44px] rounded-lg bg-white/10 hover:bg-[#b4dffc] hover:text-[#0a1c2f] flex items-center justify-center transition-colors text-white"
+                aria-label="Instagram"
+              >
+                <Instagram className="w-4 h-4" />
+              </a>
+
+              <a
+                href="https://www.linkedin.com/company/thinklinecreatives/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-11 h-11 min-w-[44px] min-h-[44px] rounded-lg bg-white/10 hover:bg-[#b4dffc] hover:text-[#0a1c2f] flex items-center justify-center transition-colors text-white"
+                aria-label="LinkedIn"
+              >
+                <Linkedin className="w-4 h-4" />
               </a>
             </div>
           </div>
